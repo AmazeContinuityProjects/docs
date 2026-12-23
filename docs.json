@@ -869,7 +869,6 @@
                 "root": "amazecc-dashboard/03-admin-workspaces/index",
                 "pages": [
                   "amazecc-dashboard/03-admin-workspaces/question-bank-and-ocr",
-                  "amazecc-dashboard/03-admin-workspaces/gorobo-store",
                   "amazecc-dashboard/03-admin-workspaces/transport-and-dayscholars",
                   "amazecc-dashboard/03-admin-workspaces/system-tools"
                 ]
@@ -925,7 +924,6 @@
                   "amazecc-dashboard/06-code-tour/admin-overview-data-flow",
                   "amazecc-dashboard/06-code-tour/shared-admin-ui",
                   "amazecc-dashboard/06-code-tour/content-workspaces-code-tour",
-                  "amazecc-dashboard/06-code-tour/gorobo-code-tour",
                   "amazecc-dashboard/06-code-tour/operations-code-tour",
                   "amazecc-dashboard/06-code-tour/workspace-module-catalog",
                   "amazecc-dashboard/06-code-tour/mintlify-and-ai-tools"
