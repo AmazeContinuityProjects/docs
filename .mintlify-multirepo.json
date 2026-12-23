@@ -11,7 +11,7 @@
   "sources": {
     "amazecc": {
       "repo": "AmazeContinuityProjects/AmazeCC",
-      "sha": "bec4ecfaa86121bc2487007d2695c5e4bcb28166"
+      "sha": "7f9c26ce09cdd3ec7477f478c8afafa7d8e36f5c"
     },
     "amazecc-dashboard": {
       "repo": "AmazeContinuityProjects/AmazeCC-Dashboard",
@@ -19,7 +19,7 @@
     },
     "amazecc-api": {
       "repo": "AmazeContinuityProjects/AmazeCC-API",
-      "sha": "319c5cf5d258a43fa76ee66d96a553006f83ddd0"
+      "sha": "ba822388d31569bbdfce22580e686e77bca2ae93"
     },
     "amazecc-club-hub": {
       "repo": "AmazeContinuityProjects/AmazeCC-Club-Hub",
@@ -37,7 +37,7 @@
     "amazecc-kotlin": {
       "repo": "AmazeContinuityProjects/Amazecc-Kotlin",
       "ref": "overhaul/m3e-stateless-redesign",
-      "sha": "41cbfb18e9596d0ec602684976834ba0ff543701"
+      "sha": "0cd84141a3d1b4b457b28b0a4a0bec6fa6386da6"
     }
   }
 }
