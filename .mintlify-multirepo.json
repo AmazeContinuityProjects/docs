@@ -11,15 +11,15 @@
   "sources": {
     "amazecc": {
       "repo": "AmazeContinuityProjects/AmazeCC",
-      "sha": "7f9c26ce09cdd3ec7477f478c8afafa7d8e36f5c"
+      "sha": "68151f6f3bd991fe74c2d92245e9f6d43a66d880"
     },
     "amazecc-dashboard": {
       "repo": "AmazeContinuityProjects/AmazeCC-Dashboard",
-      "sha": "706fe301ab9fa1e32f37f8796b86102a6818bc1f"
+      "sha": "947367257b8e99473b6d2a901f66f7bab7f5a0b9"
     },
     "amazecc-api": {
       "repo": "AmazeContinuityProjects/AmazeCC-API",
-      "sha": "ba822388d31569bbdfce22580e686e77bca2ae93"
+      "sha": "43ee2e353932812ec4f1665d87b38618e8b75304"
     },
     "amazecc-club-hub": {
       "repo": "AmazeContinuityProjects/AmazeCC-Club-Hub",
