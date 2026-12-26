@@ -1124,7 +1124,6 @@
                 "group": "LMS & Koha",
                 "root": "amazecc-api/03-api-reference/lms-koha/index",
                 "pages": [
-                  "amazecc-api/03-api-reference/lms-koha/koha-availability",
                   "amazecc-api/03-api-reference/lms-koha/koha-detail",
                   "amazecc-api/03-api-reference/lms-koha/koha-patron",
                   "amazecc-api/03-api-reference/lms-koha/koha-search",
