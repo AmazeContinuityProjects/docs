@@ -11,7 +11,7 @@
   "sources": {
     "amazecc": {
       "repo": "AmazeContinuityProjects/AmazeCC",
-      "sha": "bc79deb2e59467147c76b3f830bba889f3ab104c"
+      "sha": "d9e9a42ceecccfd60966abc5506e2a50469fb8e1"
     },
     "amazecc-dashboard": {
       "repo": "AmazeContinuityProjects/AmazeCC-Dashboard",
@@ -19,7 +19,7 @@
     },
     "amazecc-api": {
       "repo": "AmazeContinuityProjects/AmazeCC-API",
-      "sha": "6d5526f8bcef38484cdf8bd2ce8305dc891f6d25"
+      "sha": "13d17281cfc90c55aeb18242700b4a612d81a696"
     },
     "amazecc-club-hub": {
       "repo": "AmazeContinuityProjects/AmazeCC-Club-Hub",
