@@ -11,7 +11,7 @@
   "sources": {
     "amazecc": {
       "repo": "AmazeContinuityProjects/AmazeCC",
-      "sha": "de280dda8c1fecfd56319b073aba98ed84a92d1d"
+      "sha": "ef8d72a14cd844b823bf3623e5533e4bfb38c0ed"
     },
     "amazecc-dashboard": {
       "repo": "AmazeContinuityProjects/AmazeCC-Dashboard",
